@@ -1,10 +1,13 @@
 # Muleta Sisay | Full-Stack Developer Portfolio
 
 [![React](https://img.shields.io/badge/React-18.3-10b981?style=flat-square&logo=react)](https://react.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Vite-6.4-646cff?style=flat-square&logo=vite)](https://vitejs.dev/)
+[![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Django](https://img.shields.io/badge/Django-5.1-092e20?style=flat-square&logo=django)](https://www.djangoproject.com/)
 [![DRF](https://img.shields.io/badge/DRF-3.17-ff1709?style=flat-square)](https://www.django-rest-framework.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-336791?style=flat-square&logo=postgresql)](https://neon.tech/)
+[![Cloudinary](https://img.shields.io/badge/Cloudinary-1.41.0+-3448C5?style=flat-square&logo=cloudinary&logoColor=white)](https://cloudinary.com/)
 
 ---
 
